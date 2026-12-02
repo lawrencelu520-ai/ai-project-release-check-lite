@@ -9,6 +9,8 @@ AI says a website is finished. What does the evidence actually show? This lightw
 - Create a copyable preflight checklist and compare supplied evidence after a fix.
 - No executable scripts, external requests, automatic scanning or deployment. It is not a security audit or functional test.
 
+**Want to check a whole project folder instead?** [Get AI Build Handoff Check ($9.99 one-time)](https://lawrencelu.gumroad.com/l/ai-build-handoff-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite), the separate commercial edition with a local static checker, HTML reports and baseline rechecks. The free Lite skill below works independently.
+
 ## Install
 
 For compatible Agent Skills clients, the open-source [skills CLI](https://github.com/vercel-labs/skills) can install from this public repository:
@@ -37,7 +39,7 @@ See the [fictional example and report template](references/release-check-templat
 
 The free skill works independently; buying anything is optional. The commercial tool is primarily for static HTML/CSS sites and exported static folders. It requires Node.js and local folder access, is read-only for the checked folder, and does not run the site or perform a security audit. The product page lists its actual compatibility and limitations.
 
-[View AI Build Handoff Check on Gumroad](https://lawrencelu.gumroad.com/l/ai-build-handoff-check) · $9.99 one-time at the time of publication.
+[View AI Build Handoff Check on Gumroad](https://lawrencelu.gumroad.com/l/ai-build-handoff-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite) · $9.99 one-time at the time of publication.
 
 ## License and feedback
 
