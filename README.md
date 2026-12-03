@@ -9,7 +9,7 @@ AI says a website is finished. What does the evidence actually show? This lightw
 - Create a copyable preflight checklist and compare supplied evidence after a fix.
 - No executable scripts, external requests, automatic scanning or deployment. It is not a security audit or functional test.
 
-**Want to check a whole project folder instead?** [Get AI Build Handoff Check ($9.99 one-time)](https://lawrencelu.gumroad.com/l/ai-build-handoff-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite), the separate commercial edition with a local static checker, HTML reports and baseline rechecks. The free Lite skill below works independently.
+**Need to check a whole static website folder instead of pasting evidence into an AI?** [See AI Build Handoff Check ($9.99 one-time)](https://fatfatstudio.com/products/ai-build-handoff-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite) for the separate local checker, sample HTML reports, requirements and limitations. The free Lite skill below works independently.
 
 ## Free field guides
 
@@ -19,6 +19,13 @@ AI says a website is finished. What does the evidence actually show? This lightw
 - [Compare the free and commercial editions](https://fatfatstudio.com/products/ai-build-handoff-check) — scope, requirements, sample reports and limitations.
 
 All three guides can be used without buying anything.
+
+## Free browser checks for handoff files
+
+- [Image specification checker](https://fatfatstudio.com/free-tools/image-spec-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite) — check dimensions, aspect ratio, file size and transparency against your own requirements.
+- [CSV import checker](https://fatfatstudio.com/free-tools/csv-import-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite) — find encoding and structural issues before import, including physical line locations.
+
+Both are separate free web tools, with no signup or file upload; try their synthetic examples without using client files.
 
 ## Install
 
@@ -48,7 +55,7 @@ See the [fictional example and report template](references/release-check-templat
 
 The free skill works independently; buying anything is optional. The commercial tool is primarily for static HTML/CSS sites and exported static folders. It requires Node.js and local folder access, is read-only for the checked folder, and does not run the site or perform a security audit. The product page lists its actual compatibility and limitations.
 
-[View AI Build Handoff Check on Gumroad](https://lawrencelu.gumroad.com/l/ai-build-handoff-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite) · $9.99 one-time at the time of publication.
+[View AI Build Handoff Check on the official product page](https://fatfatstudio.com/products/ai-build-handoff-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite) · $9.99 one-time at the time of publication. [Go directly to Gumroad](https://lawrencelu.gumroad.com/l/ai-build-handoff-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite) if you already know it fits your needs.
 
 ## License and feedback
 
