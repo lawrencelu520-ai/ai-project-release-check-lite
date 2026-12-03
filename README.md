@@ -11,6 +11,15 @@ AI says a website is finished. What does the evidence actually show? This lightw
 
 **Want to check a whole project folder instead?** [Get AI Build Handoff Check ($9.99 one-time)](https://lawrencelu.gumroad.com/l/ai-build-handoff-check?utm_source=github&utm_medium=readme&utm_campaign=release-check-lite), the separate commercial edition with a local static checker, HTML reports and baseline rechecks. The free Lite skill below works independently.
 
+## Free field guides
+
+- [Website launch checklist](https://fatfatstudio.com/guides/website-launch-checklist) — 24 manual checks, an interactive list, a printable PDF and a Markdown handoff record.
+- [Using a review skill with Claude Code and Codex](https://fatfatstudio.com/guides/claude-code-codex-skills) — documented skill setup and a fictional evidence-based review example.
+- [A website handoff report and recheck](https://fatfatstudio.com/guides/ai-website-handoff-report-example) — inspect the actual outputs of a fictional test project; see why zero findings is not the same as acceptance.
+- [Compare the free and commercial editions](https://fatfatstudio.com/products/ai-build-handoff-check) — scope, requirements, sample reports and limitations.
+
+All three guides can be used without buying anything.
+
 ## Install
 
 For compatible Agent Skills clients, the open-source [skills CLI](https://github.com/vercel-labs/skills) can install from this public repository:
